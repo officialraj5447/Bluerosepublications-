@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#080d20">
 
 <title>BLUE ROSE PUBLICATION | Work From Home</title>
-<meta name="description" content="Explore work from home opportunities and useful guidance. Join Blue Rose Publication on Telegram.">
+<meta name="description" content="Explore useful resources, work from home information and updates. Join Blue Rose Publication on Telegram.">
 
 <!-- META PIXEL -->
 <script>
@@ -49,6 +49,7 @@ body {
   background: #080d20;
   color: #fff;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 .container {
@@ -65,6 +66,7 @@ body {
   font-weight: bold;
 }
 
+/* HEADER AND LOGO */
 header {
   padding: 25px 0 15px;
   text-align: center;
@@ -81,11 +83,12 @@ header {
 }
 
 .logo-img {
-  width: 75px;
-  height: 75px;
+  width: 78px;
+  height: 78px;
   object-fit: contain;
   border-radius: 50%;
   background: #fff;
+  display: block;
 }
 
 .logo span {
@@ -116,6 +119,7 @@ header {
   font-size: 14px;
 }
 
+/* HERO */
 .hero {
   padding: 42px 0 55px;
   text-align: center;
@@ -177,6 +181,7 @@ h1 {
   margin-top: 12px;
 }
 
+/* STATS */
 .stats {
   display: grid;
   grid-template-columns: repeat(3,1fr);
@@ -203,6 +208,7 @@ h1 {
   font-size: 13px;
 }
 
+/* FEATURES */
 section {
   padding: 35px 0;
 }
@@ -256,6 +262,7 @@ section {
   font-size: 13px;
 }
 
+/* JOIN BOX */
 .join-box {
   text-align: center;
   margin: 45px auto;
@@ -277,6 +284,7 @@ section {
   font-size: 14px;
 }
 
+/* FAQ */
 .faq {
   max-width: 800px;
   margin: 25px auto 45px;
@@ -303,6 +311,7 @@ details p {
   padding-top: 12px;
 }
 
+/* DISCLAIMER */
 .disclaimer {
   padding: 22px;
   background: #151a2b;
@@ -322,6 +331,7 @@ details p {
   font-size: 12px;
 }
 
+/* FOOTER */
 footer {
   text-align: center;
   padding: 25px 10px;
@@ -336,19 +346,58 @@ footer a {
   margin: 0 7px;
 }
 
+/* MOBILE */
 @media(max-width:700px) {
-  .container {width: 91%;}
-  .logo {font-size: 17px;}
-  .logo-img {width: 62px;height: 62px;}
-  .hero {padding: 35px 0 42px;}
-  .hero p {font-size: 14px;}
-  .stats {gap: 8px;}
-  .stat {padding: 17px 5px;}
-  .stat strong {font-size: 20px;}
-  .stat span {font-size: 11px;}
-  .features {grid-template-columns: 1fr;}
-  .section-title {font-size: 25px;}
-  .join-box h2 {font-size: 24px;}
+  .container {
+    width: 91%;
+  }
+
+  .logo {
+    font-size: 17px;
+    gap: 9px;
+  }
+
+  .logo-img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .hero {
+    padding: 35px 0 42px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 17px 5px;
+  }
+
+  .stat strong {
+    font-size: 20px;
+  }
+
+  .stat span {
+    font-size: 11px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+
+  .join-box h2 {
+    font-size: 24px;
+  }
+
   .cta {
     width: 100%;
     max-width: 340px;
@@ -369,9 +418,11 @@ footer a {
   <div class="container">
 
     <div class="logo">
-      <img src="blue-rose-logo.webp"
-           alt="Blue Rose Publication Logo"
-           class="logo-img">
+      <img
+        src="./IMG-20261202-WA0018.jpg"
+        alt="Blue Rose Publication Logo"
+        class="logo-img"
+      >
       <div>BLUE ROSE <span>PUBLICATION</span></div>
     </div>
 
@@ -399,7 +450,7 @@ footer a {
     <h1>Work From Home Opportunities</h1>
 
     <p>
-      Discover work-from-home opportunities, flexible earning options,
+      Discover work-from-home opportunities, flexible options,
       and practical guidance to help you explore your journey from home.
     </p>
 
@@ -500,8 +551,8 @@ footer a {
       <details>
         <summary>Is joining the Telegram community free?</summary>
         <p>
-          Yes, you can use the Telegram invite link to join
-          the community without a website access fee.
+          You can join the Telegram community using the invite link.
+          Review the information shared in the channel.
         </p>
       </details>
 
@@ -554,7 +605,7 @@ footer a {
   </p>
 </footer>
 
-<!-- SUBSCRIBE EVENT ON TELEGRAM BUTTON CLICK -->
+<!-- META PIXEL SUBSCRIBE EVENT -->
 <script>
 document.querySelectorAll('.telegram-join').forEach(function(button) {
   button.addEventListener('click', function() {
